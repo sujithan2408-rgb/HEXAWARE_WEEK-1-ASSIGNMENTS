@@ -1,0 +1,2 @@
+# HEXAWARE_WEEK-1-ASSIGNMENTS
+Training Assignments
